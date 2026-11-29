@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Rental | Sign in</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page signin-page">
+  <main class="auth-shell signin-shell">
+    <section class="auth-banner">
+      <a class="brand" href="index.html">Car<span>Rental</span></a>
+      <div class="signin-promo">
+        <p class="eyebrow">The road, your way</p>
+        <h1>Good trips start with the right keys.</h1>
+        <p>Find your next ride, book in minutes, and make more of the miles ahead.</p>
+        <div class="signin-perks" aria-label="CarRental benefits">
+          <span><span class="perk-icon" aria-hidden="true">✓</span> Easy, secure booking</span>
+          <span><span class="perk-icon" aria-hidden="true">✓</span> Cars for every journey</span>
+        </div>
+      </div>
+      <div class="signin-banner-foot">
+        <span class="road-mark" aria-hidden="true">↗</span>
+        <small>Your next adventure is closer than you think.</small>
+      </div>
+    </section>
+    <section class="auth-form">
+      <div class="signin-heading">
+        <span class="signin-avatar" aria-hidden="true">↗</span>
+        <p class="eyebrow">Welcome back</p>
+        <h2>Let’s get you moving.</h2>
+        <p class="muted">Sign in to pick up where your journey left off.</p>
+      </div>
+      <form id="loginForm">
+        <!-- FIX: Browser password managers can populate and submit these fields reliably with autocomplete hints. -->
+        <label for="email">Email address</label>
+        <div class="signin-input-wrap">
+          <span class="input-icon" aria-hidden="true">@</span>
+          <input id="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div class="signin-password-label">
+          <label for="password">Password</label>
+        </div>
+        <div class="signin-input-wrap">
+          <span class="input-icon signin-lock" aria-hidden="true">●</span>
+          <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+          <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+        </div>
+        <p id="loginMessage" class="message" aria-live="polite"></p>
+        <button class="signin-submit" type="submit"><span>Sign in</span><span aria-hidden="true">→</span></button>
+      </form>
+      <p class="signin-register">New to CarRental? <a href="register.html">Create an account <span aria-hidden="true">→</span></a></p>
+      <div class="demo signin-demo">
+        <div class="demo-heading"><strong>Just exploring?</strong><span>Try a demo account</span></div>
+        <div class="demo-actions">
+          <button type="button" class="demo-account" data-demo-account="admin">
+            <span class="demo-account-icon" aria-hidden="true">A</span>
+            <span><strong>Admin</strong><small>Explore all features</small></span>
+            <span class="demo-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" class="demo-account" data-demo-account="staff">
+            <span class="demo-account-icon staff-icon" aria-hidden="true">S</span>
+            <span><strong>Staff</strong><small>Explore staff tools</small></span>
+            <span class="demo-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <p class="small muted">Selecting an account fills the demo credentials for you.</p>
+      </div>
+      <p class="small muted signin-disclaimer">Demo only: passwords are stored in this browser. Do not use real credentials.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

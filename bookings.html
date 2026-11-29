@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookings</title>
+  </head>
+  <body>
+    <p>
+      Opening bookings…
+      <a id="continueLink" href="app.html#myBookings">Continue</a>
+    </p>
+    <script>
+      var currentUser = JSON.parse(
+        localStorage.getItem("carRentalV2CurrentUser") || "null",
+      );
+      if (currentUser && currentUser.role !== "customer") {
+        window.location.replace("app.html#bookings");
+      } else {
+        window.location.replace("app.html#myBookings");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Rental | Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-banner">
+      <a class="brand" href="index.html">Car<span>Rental</span></a>
+      <div><p class="eyebrow">A better way to travel</p><h1>Your next great drive starts here.</h1>
+      <p>Create an account and find a car that fits your plans.</p></div>
+      <small>Simple bookings. Clear prices. More freedom.</small>
+    </section>
+    <section class="auth-form">
+      <p class="eyebrow">Get started</p><h2>Create your account</h2>
+      <form id="registerForm">
+        <!-- FIX: Add standard autocomplete hints and native confirmation validation support. -->
+        <label for="name">Full name</label><input id="name" autocomplete="name" required>
+        <label for="email">Email address</label><input id="email" type="email" autocomplete="email" required>
+        <label for="password">Password (at least 6 characters)</label><input id="password" type="password" minlength="6" autocomplete="new-password" required>
+        <label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" minlength="6" autocomplete="new-password" required>
+        <p id="registerMessage" class="message" aria-live="polite"></p>
+        <button type="submit">Create account</button>
+      </form>
+      <p class="center">Already have an account? <a href="index.html">Sign in</a></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
